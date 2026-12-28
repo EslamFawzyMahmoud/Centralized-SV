@@ -1035,6 +1035,10 @@ def show_dashboard():
     user_teams = st.session_state.user_teams
     user_dashboards = st.session_state.user_dashboards
 
+    if is_admin(current_user):
+        user_teams = get_available_teams()
+        user_dashboards = ["all"]
+
     if not user_teams:
         st.markdown("""
             <div style="text-align: center; padding: 60px 20px;">
