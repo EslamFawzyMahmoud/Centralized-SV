@@ -19,11 +19,45 @@
         "SD Help Desk"
       ],
       "dashboards": [
+        "Daily BO Dashboard",
         "Bouncing Dashboard",
+        "All Running Dashboard",
         "E2E Dashboard",
-        "Area Dashboard",
+        "Core CS Dashboard",
+        "HD Queue Dashboard",
         "NOC Internal Dashboard",
-        "NOC External Dashboard"
+        "NOC External Dashboard",
+        "RET Dashboard",
+        "ISP Dashboard",
+        "Performance TTs Dashboard",
+        "FM Dashboard",
+        "Auto FM Aging",
+        "Front Office Dashboard"
+      ]
+    },
+    {
+      "username": "MohamedBassiouni",
+      "password": "MohamedBassiouni",
+      "teams": [
+        "SD Help Desk",
+        "Incident Management"
+      ],
+      "dashboards": [
+        "Daily BO Dashboard",
+        "Bouncing Dashboard",
+        "All Running Dashboard",
+        "E2E Dashboard",
+        "Core CS Dashboard",
+        "HD Queue Dashboard",
+        "NOC Internal Dashboard",
+        "NOC External Dashboard",
+        "RET Dashboard",
+        "ISP Dashboard",
+        "Performance TTs Dashboard",
+        "FM Dashboard",
+        "Auto FM Aging",
+        "Front Office Dashboard",
+        "Incident Management Dashboard"
       ]
     },
     {
@@ -31,26 +65,24 @@
       "password": "YassinSalah",
       "teams": [
         "SD Help Desk",
-        "Change Management"
+        "Incident Management"
       ],
       "dashboards": [
         "Bouncing Dashboard",
+        "All Running Dashboard",
         "E2E Dashboard",
+        "Core CS Dashboard",
+        "Daily BO Dashboard",
+        "HD Queue Dashboard",
+        "NOC Internal Dashboard",
+        "NOC External Dashboard",
+        "RET Dashboard",
+        "Performance TTs Dashboard",
+        "ISP Dashboard",
         "FM Dashboard",
-        "Area Dashboard",
-        "Open Changes"
-      ]
-    },
-    {
-      "username": "MohamedBassiouni",
-      "password": "MohamedBassiouni",
-      "teams": [
-        "SD Help Desk"
-      ],
-      "dashboards": [
-        "Area Dashboard",
-        "FM Dashboard",
-        "Daily BO Dashboard"
+        "Auto FM Aging",
+        "Front Office Dashboard",
+        "Incident Management Dashboard"
       ]
     }
   ]
