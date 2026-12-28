@@ -1,0 +1,94 @@
+{
+  "teams": [
+    {
+      "name": "SD Help Desk",
+      "description": "Service Desk and Help Desk Support Team",
+      "dashboards": [
+        {
+          "name": "Bouncing Dashboard",
+          "url": "https://app.powerbi.com/reportEmbed?reportId=aafd53e7-f83f-41a8-9e27-64404aefe35f&autoAuth=true&ctid=92e84ceb-fbfd-47ab-be52-080c6b87953f"
+        },
+        {
+          "name": "All Running Dashboard",
+          "url": "https://app.powerbi.com/reportEmbed?reportId=23ad102a-5616-4f4c-aa12-8ea9d3672540&autoAuth=true&ctid=92e84ceb-fbfd-47ab-be52-080c6b87953f"
+        },
+        {
+          "name": "E2E Dashboard",
+          "url": "https://app.powerbi.com/reportEmbed?reportId=2331a3d7-8c06-482a-b5e1-5d57e215af13&autoAuth=true&ctid=92e84ceb-fbfd-47ab-be52-080c6b87953f"
+        },
+        {
+          "name": "Core CS Dashboard",
+          "url": "https://app.powerbi.com/reportEmbed?reportId=d4084138-4dae-4448-87a8-b0ad4183c6ad&autoAuth=true&ctid=92e84ceb-fbfd-47ab-be52-080c6b87953f"
+        },
+        {
+          "name": "Daily BO Dashboard",
+          "url": "https://app.powerbi.com/reportEmbed?reportId=66eca171-e14a-49b2-97c6-c3a1339babba&autoAuth=true&ctid=92e84ceb-fbfd-47ab-be52-080c6b87953f"
+        },
+        {
+          "name": "Area Dashboard",
+          "url": "https://app.powerbi.com/reportEmbed?reportId=6d52259e-9d60-4837-a64c-3e47a61927e5&autoAuth=true&ctid=92e84ceb-fbfd-47ab-be52-080c6b87953f"
+        },
+        {
+          "name": "FM Dashboard",
+          "url": "https://app.powerbi.com/reportEmbed?reportId=59d739fe-a53e-4a14-89af-68c69e963bcb&autoAuth=true&ctid=92e84ceb-fbfd-47ab-be52-080c6b87953f"
+        },
+        {
+          "name": "HD Queue Dashboard",
+          "url": "https://app.powerbi.com/reportEmbed?reportId=14bf3250-9d81-405a-9a12-efa58b59d979&autoAuth=true&ctid=92e84ceb-fbfd-47ab-be52-080c6b87953f"
+        },
+        {
+          "name": "Governance Dashboard",
+          "url": "https://app.powerbi.com/reportEmbed?reportId=7dbaf077-ae2d-45b4-a938-a70391a764bb&autoAuth=true&ctid=92e84ceb-fbfd-47ab-be52-080c6b87953f"
+        },
+        {
+          "name": "NOC Internal Dashboard",
+          "url": "https://app.powerbi.com/reportEmbed?reportId=c449b839-3624-403b-b1c5-2b597b47d1ce&autoAuth=true&ctid=92e84ceb-fbfd-47ab-be52-080c6b87953f"
+        },
+        {
+          "name": "NOC External Dashboard",
+          "url": "https://app.powerbi.com/reportEmbed?reportId=2741e292-9c36-4545-b63f-e5bb46bdb1f2&autoAuth=true&ctid=92e84ceb-fbfd-47ab-be52-080c6b87953f"
+        },
+        {
+          "name": "RET Dashboard",
+          "url": "https://app.powerbi.com/reportEmbed?reportId=6cedbac7-6c8c-4c64-82ef-701f20e425cf&autoAuth=true&ctid=92e84ceb-fbfd-47ab-be52-080c6b87953f"
+        },
+        {
+          "name": "ISP Dashboard",
+          "url": "https://app.powerbi.com/reportEmbed?reportId=95d5d827-e511-4da0-b83c-72ad68f14fb5&autoAuth=true&ctid=92e84ceb-fbfd-47ab-be52-080c6b87953f"
+        },
+        {
+          "name": "Performance TTs Dashboard",
+          "url": "https://app.powerbi.com/reportEmbed?reportId=5ebe5cbd-c585-4a60-89d8-c6c662493ce0&autoAuth=true&ctid=92e84ceb-fbfd-47ab-be52-080c6b87953f"
+        },
+        {
+          "name": "FM Request",
+          "url": "https://ericsson-my.sharepoint.com/personal/fawzy_mahmoud_eslam_ericsson_com/_layouts/15/Doc.aspx?sourcedoc={e28932af-a71a-4543-b4d9-40901ef2a021}&action=embedview&wdAllowInteractivity=False&wdHideGridlines=True&wdHideHeaders=True&wdInConfigurator=True&wdInConfigurator=True"
+        }
+      ]
+    },
+    {
+      "name": "Change Management",
+      "description": "Change Management and Release Control Team",
+      "dashboards": [
+        {
+          "name": "Open Changes",
+          "url": ""
+        },
+        {
+          "name": "Results",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "name": "Problem Management",
+      "description": "Problem Management and Root Cause Analysis Team",
+      "dashboards": [
+        {
+          "name": "Monthly Transmission Dasshboard",
+          "url": "https://app.powerbi.com/reportEmbed?reportId=291b715d-7f61-4b32-a54d-f5361c15be2a&autoAuth=true&ctid=92e84ceb-fbfd-47ab-be52-080c6b87953f"
+        }
+      ]
+    }
+  ]
+}

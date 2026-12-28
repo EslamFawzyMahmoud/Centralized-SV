@@ -1,0 +1,57 @@
+{
+  "admin": {
+    "username": "EslamFawzy",
+    "password": "EslamFawzy",
+    "teams": [
+      "SD Help Desk",
+      "Change Management",
+      "Problem Management"
+    ],
+    "dashboards": [
+      "all"
+    ]
+  },
+  "users": [
+    {
+      "username": "SaraAyoub",
+      "password": "SaraAyoub",
+      "teams": [
+        "SD Help Desk"
+      ],
+      "dashboards": [
+        "Bouncing Dashboard",
+        "E2E Dashboard",
+        "Area Dashboard",
+        "NOC Internal Dashboard",
+        "NOC External Dashboard"
+      ]
+    },
+    {
+      "username": "YassinSalah",
+      "password": "YassinSalah",
+      "teams": [
+        "SD Help Desk",
+        "Change Management"
+      ],
+      "dashboards": [
+        "Bouncing Dashboard",
+        "E2E Dashboard",
+        "FM Dashboard",
+        "Area Dashboard",
+        "Open Changes"
+      ]
+    },
+    {
+      "username": "MohamedBassiouni",
+      "password": "MohamedBassiouni",
+      "teams": [
+        "SD Help Desk"
+      ],
+      "dashboards": [
+        "Area Dashboard",
+        "FM Dashboard",
+        "Daily BO Dashboard"
+      ]
+    }
+  ]
+}
