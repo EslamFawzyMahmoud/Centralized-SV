@@ -30,6 +30,9 @@ st.markdown("""
 
     footer { visibility: hidden; height: 0px; padding: 0px; }
     div[data-testid="stFooter"] { display: none; }
+    
+    header[data-testid="stHeader"] { display: none !important; }
+    
     .stAppDeployButton, div[data-testid="stToolbar"], #MainMenu { display: none !important; }
 
     .block-container {
